@@ -124,7 +124,7 @@ def main(job):
     final_score_topk = top_biased_scores.mean()
     print(f"Top-{top_k} biased similarity: {final_score_topk:.2f}")
     combined_score = 0.5 * max_score + 0.5 * final_score_topk  # simple average
-    threshold = 0.45
+    threshold = 0.5
 
     if combined_score > threshold:
         return True

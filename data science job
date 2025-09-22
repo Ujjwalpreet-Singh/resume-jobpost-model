@@ -1,32 +1,30 @@
-Job Title: Data Science Intern - AI/ML Solutions
-Job Type: Internship (On-Site - West Delhi)
-Duration: 6 Months
-Location: Delhi Pre Placement Offer (Based on performance)
-
-To apply kindly Fill this form - https://forms.gle/ytAXm9wdaMcVT1XT6
-
-At FloData Analytics, we’re seeking a versatile Data Science Intern with curiosity across Machine Learning, Computer Vision, and Generative AI. The ideal candidate should demonstrate curiosity and adaptability in exploring diverse AI applications, from classical ML algorithms to cutting-edge generative models and vision systems. You’ll work on real-world, cross-domain projects, combining analytical rigor with creative problem-solving and clear communication. We value self-motivation, continuous learning, and the ability to work both independently and collaboratively in a dynamic environment.
-
-Key Responsibilities
-
-Assist in developing end-to-end AI solutions across multiple domains - classical machine learning, computer vision, and generative AI applications, working with both structured and unstructured data
-Build robust data pipelines to preprocess, clean, and transform diverse data types (text, images, time-series), ensuring high-quality inputs for modeling; conduct in-depth exploratory data analysis (EDA) to uncover patterns
-Implement and optimize models, ranging from traditional algorithms to advanced architectures (e.g., CNNs, transformers), tailored to project requirements; benchmark and evaluate model performance to ensure scalability, accuracy, and efficiency.
-Exposure to advanced AI methodologies, including transfer learning, prompt engineering, and retrieval-augmented generation (RAG).
-Assist in deploying AI solutions using web frameworks (Streamlit/Flask/FastAPI) to create interactive applications with integrated AI capabilities
-Collaborate with senior data scientists on cross-functional projects combining vision, language, and predictive analytics components
-Skills Required
-
-Education: Pursuing a degree/Graduate in Data Science, Computer Science, Mathematics, or a related field
-Programming: Strong Python proficiency with NumPy, Pandas, Matplotlib/Seaborn; decent SQL expertise
-Machine Learning: Understanding of supervised/unsupervised algorithms, statistical concepts, probability distributions, hypothesis testing, and time series analysis
-Deep Learning: Experience with TensorFlow/PyTorch; Understanding of neural network architectures (CNNs, transformers)
-Computer Vision: Familiarity with OpenCV, object detection (YOLO), OCR, and segmentation techniques
-NLP & Generative AI: Knowledge of text preprocessing, embeddings, LLMs, prompt engineering, and RAG system
-Good to Have
-
-Experience with AI frameworks (LangChain, LamaIndex, Crew AI)
-Speech recognition models (OpenAI Whisper)
-Automation tools (n8n) and containerization (Docker)
-Portfolio demonstrating cross-domain AI projects
-Version control with Git
+Full job description
+Job Title: Data Scientist
+Experience: 2 to 4 Years
+Location: Delhi/NCR
+Industry: Information Technology & Services
+Employment Type: Full-time
+About the Role:
+We are looking for a passionate and results-driven Data Scientist to join our growing analytics and AI/ML team. The ideal candidate will bring hands-on experience in data exploration, model building, and deployment. You will work closely with cross-functional teams to deliver actionable insights and machine learning solutions that drive business value.
+Key Responsibilities:
+Collect, clean, and preprocess large datasets from various sources.
+Perform exploratory data analysis and visualize patterns and trends.
+Build and validate machine learning and statistical models.
+Translate business problems into data science problems and solutions.
+Communicate findings through reports, dashboards, and visualizations.
+Collaborate with engineering and product teams to deploy data-driven solutions.
+Stay updated with the latest tools, technologies, and industry trends.
+Required Skills and Qualifications:
+Bachelor's or Master's degree in Computer Science, Statistics, Mathematics, Data Science, or related field.
+2 to 4 years of industry experience in data science, machine learning, or applied statistics.
+Proficient in Python (NumPy, pandas, scikit-learn, matplotlib, etc.).
+Solid understanding of supervised and unsupervised ML algorithms.
+Experience with SQL and data querying from relational databases.
+Familiarity with tools like Jupyter, Git, and cloud platforms (AWS/Azure/GCP) is a plus.
+Exposure to model deployment and MLOps practices is desirable.
+Strong analytical thinking and problem-solving skills.
+Good communication and team collaboration abilities.
+Nice to Have:
+Experience with NLP, computer vision, or time-series analysis.
+Knowledge of Big Data tools (Spark, Hadoop).
+Experience with data visualization libraries (Seaborn, Plotly, Power BI, Tableau).
